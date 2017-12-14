@@ -13,7 +13,18 @@
 
 ## প্রস্তুতি 
 * অলরেডি জয়েন না করে থাকলে [Slack][4] ওয়ার্কস্পেস এ জয়েন করুন  
-* অনুবাদ প্রজেক্ট ফর্ক করে নিন (আপনার গিটহাব অ্যাকাউন্টে) 
+* [অনুবাদ প্রজেক্ট](https://github.com/ajaxray/php-the-right-way) ফর্ক করে নিন (আপনার গিটহাব অ্যাকাউন্টে) 
+* ক্লোন করুন ও আপস্ট্রিম সেট করুন 
+
+```bash
+# Clone your fork of the repo into the current directory
+git clone https://github.com/<your-username>/php-the-right-way.git
+# Navigate to the newly cloned directory
+cd php-the-right-way
+git checkout gh-pages
+# Assign the base repo of Bangla translation to a remote called "upstream"
+git remote add upstream https://github.com/ajaxray/php-the-right-way.git
+```
 
 ## কন্ট্রিবিউশন
 1. [অনুবাদ প্রজেক্টের][3] এর `To Do` কলামে থাকা কোন ইস্যু, নিজের নামে অ্যাসাইন করে নিন ও কার্ডটি `In Progress` কলামে মুভ করুন। 
@@ -21,7 +32,10 @@
 3. অনুবাদ শুরু করার পূর্বে [[বাংলা স্টাইল গাইড|বাংলা-অনুবাদের-স্টাইল-গাইড]] ও [[সতর্কতা|কিছু-জরুরি-সতর্কতা]] দেখে নিন।
 4. প্রত্যেক সেকশন অনুবাদ হয়ে গেলেই কমিট করুন। কমিট মেসেজে সেকশনের নাম উল্লেখ করুন। 
 5. মাঝে মাঝে নিজের রিপোতে পুশ করে ব্যাকআপ রাখুন।  
-6. একটা টাস্কের কাজ সম্পুর্ণ হয়ে গেলে নিজের রিপোতে পুশ করে PR তৈরি করুন ও প্রজেক্টে কার্ডটি `In Review` কলামে মুভ করুন। 
+6. একটা টাস্কের কাজ সম্পুর্ণ হয়ে গেলে কমিট করার পর- 
+    1. লোকাল ভার্শন আপডেট করুন `git pull --rebase upstream gh-pages`
+    2. নিজের রিপোতে পুশ করে [PR তৈরি করুন][6]
+    3. প্রজেক্টে কার্ডটি `In Review` কলামে মুভ করুন। 
 7. PR এ যেকোনো সাজেশন/কমেন্টে (যদি থাকে) দ্রুত রেসপন্স করুন ও প্রয়োজনে আপডেট+পুশ করে PR আপডেট করুন।  
 8. PR একসেপ্ট হয়ে গেলে অন্য একটি টাস্ক নিয়ে 1 থেকে স্টেপগুলো রিপিট করুন। 
 9. যদি কোন কারণে টাস্ক নেয়ার পর শেষ করতে না পারেন তাহলে কার্ডটি আবার `To Do` কলামে সরিয়ে রাখুন ও আমার নামে (ajaxray) আস্যাইন করে দিন। 
@@ -31,3 +45,4 @@
 [3]: https://github.com/ajaxray/php-the-right-way/projects/1
 [4]: https://phptherightway-bn.slack.com/
 [5]: http://www.phptherightway.com/
+[6]: https://help.github.com/articles/using-pull-requests/
