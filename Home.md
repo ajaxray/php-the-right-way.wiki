@@ -5,7 +5,7 @@
 এই উইকিতে কন্ট্রিবিউটরদের জন্য কিছু সাধারণ নির্দেশনা আছে যা আমাদের একসাথে কাজ করার প্রক্রিয়াকে সহজ করবে। এবং একইসাথে আমাদের অনুবাদের ভাব-প্রকাশভঙ্গির একটি রূপরেখা দেওয়ার চেষ্টা করবে যাতে পাঠকের কাছে বিভিন্নজনের করা বিক্ষিপ্ত অনুবাদের মত মনে না হয় ও বক্তব্যের ধারাবাহিকতা সাবলীল ও সাচ্ছন্দ্যপূর্ন হয়। 
 
 ## প্রস্তুতি পর্ব 
-* অলরেডি জয়েন না করে থাকলে [Slack][4] ওয়ার্কস্পেস এ জয়েন করুন  
+* অলরেডি জয়েন না করে থাকলে [Slack ওয়ার্কস্পেস][4] এ জয়েন করুন  
 * [অনুবাদ প্রজেক্ট](https://github.com/ajaxray/php-the-right-way) এ গিয়ে তা আপনার অ্যাকাউন্টে [ফর্ক করে নিন][1] 
 * ক্লোন করুন ও আপস্ট্রিম সেট করুন 
 ```bash
@@ -46,6 +46,6 @@ git checkout -b <topic-branch-name>
 [1]: https://guides.github.com/activities/forking/
 [2]: https://github.com/ajaxray/php-the-right-way/blob/gh-pages/CONTRIBUTING.md
 [3]: https://github.com/ajaxray/php-the-right-way/projects/1
-[4]: https://phptherightway-bn.slack.com/
+[4]: https://join.slack.com/t/phptherightway-bn/shared_invite/enQtMjc4MjQ1MjAwODcwLTExMGM3MmM3OTcwMjBkMzZmNzNjZDNlY2EzZTM2ODhiMGZiNzZkNGE3ZWU0ZWFkZmUwZjdkMjZiNWM1YzNiNjE
 [5]: http://www.phptherightway.com/
 [6]: https://help.github.com/articles/using-pull-requests/
